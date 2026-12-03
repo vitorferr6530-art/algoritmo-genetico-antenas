@@ -49,5 +49,4 @@ Felipe
 Vitor Ferreira
 
 Projeto acadêmico
-
 Trabalho de AED — Algoritmo Genético para Posicionamento de Antenas.
